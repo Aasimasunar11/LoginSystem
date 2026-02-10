@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Login System</title>
+</head>
+<body bgcolor="MistyRose">
+
+<form onsubmit="showHello(); return false;">
+    <table align="center" width="700" cellpadding="10" border="0">
+
+        <tr>
+            <td colspan="2" align="center">
+                <h1>Student Registration Form</h1>
+            </td>
+        </tr>
+
+        <tr>
+            <td>User Name :</td>
+            <td>
+                <input type="text" id="fname" size="21" placeholder="First Name">
+                <input type="text" id="lname" size="21" placeholder="Last Name">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Gender :</td>
+            <td>
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+                <input type="radio" name="gender"> Others
+            </td>
+        </tr>
+
+        <tr>
+            <td>Password :</td>
+            <td>
+                <input type="password" placeholder="Enter Password">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Mobile Number :</td>
+            <td>
+                <input type="text" placeholder="Mobile Number">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Province :</td>
+            <td>
+                <select>
+                    <option>Select Province</option>
+                    <option>Province 1</option>
+                    <option>Province 2</option>
+                    <option>Bagmati</option>
+                    <option>Gandaki</option>
+                    <option>Lumbini</option>
+                    <option>Karnali</option>
+                    <option>Sudurpashchim</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>User :</td>
+            <td>
+                <input type="radio" name="user"> Admin
+                <input type="radio" name="user"> User
+            </td>
+        </tr>
+
+        <tr>
+            <td>Address :</td>
+            <td>
+                <input type="text" placeholder="City"><br><br>
+                <input type="text" placeholder="District"><br><br>
+                <input type="text" placeholder="Province">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Programming Interest :</td>
+            <td>
+                <input type="checkbox"> C++
+                <input type="checkbox"> Java
+                <input type="checkbox"> Python
+                <input type="checkbox"> C#
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="Register">
+                <input type="reset" value="Reset">
+            </td>
+        </tr>
+
+    </table>
+</form>
+
+<br>
+
+<!-- SHOW HELLO + NAME + FLOWER BOUQUET -->
+<div id="output" align="center" style="display:none;">
+    <h2 id="hello"></h2>
+    <div>
+        <img src="https://images.unsplash.com/photo-1518972559570-04cbbc36b5b6?auto=format&fit=crop&w=150&q=80" alt="Flower 1" style="margin:5px;">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=150&q=80" alt="Flower 2" style="margin:5px;">
+        <img src="https://images.unsplash.com/photo-1493244040629-496f6d136cc3?auto=format&fit=crop&w=150&q=80" alt="Flower 3" style="margin:5px;">
+        <img src="https://images.unsplash.com/photo-1504198266282-1659872e6590?auto=format&fit=crop&w=150&q=80" alt="Flower 4" style="margin:5px;">
+    </div>
+</div>
+
+<script>
+    function showHello() {
+        var f = document.getElementById("fname").value;
+        var l = document.getElementById("lname").value;
+        document.getElementById("hello").innerHTML = "Hello " + f + " " + l + "!";
+        document.getElementById("output").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
